@@ -1,0 +1,1 @@
+{"name":"gift-swap","private":true,"type":"module","scripts":{"build":"node build.mjs","check":"tsc"},"devDependencies":{"esbuild":"^0.25.0","typescript":"^5.6.0"},"dependencies":{"lottie-web":"^5.13.0"}}
